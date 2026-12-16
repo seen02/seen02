@@ -8,40 +8,40 @@ Java와 Spring Boot로 백엔드를 개발합니다. AI 기능을 서비스에 �
   <tr>
     <th scope="row" align="left" valign="middle">백엔드</th>
     <td>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=java&amp;theme=light" width="24" height="24" align="middle" alt="">&nbsp;Java
-      &ensp; <img src="https://go-skill-icons.vercel.app/api/icons?i=spring&amp;theme=light" width="24" height="24" align="middle" alt="">&nbsp;Spring&nbsp;Boot
+      <img src="./assets/tech-stack/java.svg" width="24" height="24" align="middle" alt="">&nbsp;Java
+      &ensp; <img src="./assets/tech-stack/spring.svg" width="24" height="24" align="middle" alt="">&nbsp;Spring&nbsp;Boot
       &ensp; <img src="./assets/tech-stack/jpa.svg" width="24" height="24" align="middle" alt="">&nbsp;JPA
-      &ensp; <img src="https://go-skill-icons.vercel.app/api/icons?i=querydsl&amp;theme=light" width="24" height="24" align="middle" alt="">&nbsp;Querydsl
-      &ensp; <img src="https://go-skill-icons.vercel.app/api/icons?i=python&amp;theme=light" width="24" height="24" align="middle" alt="">&nbsp;Python
-      &ensp; <img src="https://go-skill-icons.vercel.app/api/icons?i=fastapi&amp;theme=light" width="24" height="24" align="middle" alt="">&nbsp;FastAPI
-      &ensp; <img src="https://go-skill-icons.vercel.app/api/icons?i=nodejs&amp;theme=light" width="24" height="24" align="middle" alt="">&nbsp;Node.js
+      &ensp; <img src="./assets/tech-stack/querydsl.svg" width="24" height="24" align="middle" alt="">&nbsp;Querydsl
+      &ensp; <img src="./assets/tech-stack/python.svg" width="24" height="24" align="middle" alt="">&nbsp;Python
+      &ensp; <img src="./assets/tech-stack/fastapi.svg" width="24" height="24" align="middle" alt="">&nbsp;FastAPI
+      &ensp; <img src="./assets/tech-stack/nodejs.svg" width="24" height="24" align="middle" alt="">&nbsp;Node.js
     </td>
   </tr>
   <tr>
     <th scope="row" align="left" valign="middle">데이터</th>
     <td>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=mysql&amp;theme=light" width="24" height="24" align="middle" alt="">&nbsp;MySQL
-      &ensp; <img src="https://go-skill-icons.vercel.app/api/icons?i=redis&amp;theme=light" width="24" height="24" align="middle" alt="">&nbsp;Redis
-      &ensp; <img src="https://go-skill-icons.vercel.app/api/icons?i=postgresql&amp;theme=light" width="24" height="24" align="middle" alt="">&nbsp;PostgreSQL
+      <img src="./assets/tech-stack/mysql.svg" width="24" height="24" align="middle" alt="">&nbsp;MySQL
+      &ensp; <img src="./assets/tech-stack/redis.svg" width="24" height="24" align="middle" alt="">&nbsp;Redis
+      &ensp; <img src="./assets/tech-stack/postgresql.svg" width="24" height="24" align="middle" alt="">&nbsp;PostgreSQL
       &ensp; <img src="./assets/tech-stack/pgvector.svg" width="24" height="24" align="middle" alt="">&nbsp;pgvector
     </td>
   </tr>
   <tr>
     <th scope="row" align="left" valign="middle">AI&nbsp;연동</th>
     <td>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=gemini&amp;theme=light" width="24" height="24" align="middle" alt="">&nbsp;Gemini&nbsp;API
-      &ensp; <img src="https://go-skill-icons.vercel.app/api/icons?i=ollama&amp;theme=light" width="24" height="24" align="middle" alt="">&nbsp;Ollama
-      &ensp; <img src="https://go-skill-icons.vercel.app/api/icons?i=codex&amp;theme=light" width="24" height="24" align="middle" alt="">&nbsp;Codex&nbsp;CLI
+      <img src="./assets/tech-stack/gemini.svg" width="24" height="24" align="middle" alt="">&nbsp;Gemini&nbsp;API
+      &ensp; <img src="./assets/tech-stack/ollama.svg" width="24" height="24" align="middle" alt="">&nbsp;Ollama
+      &ensp; <img src="./assets/tech-stack/codex.svg" width="24" height="24" align="middle" alt="">&nbsp;Codex&nbsp;CLI
     </td>
   </tr>
   <tr>
     <th scope="row" align="left" valign="middle">인프라·배포</th>
     <td>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=ec2&amp;theme=light" width="24" height="24" align="middle" alt="">&nbsp;AWS&nbsp;EC2
-      &ensp; <img src="https://go-skill-icons.vercel.app/api/icons?i=rds&amp;theme=light" width="24" height="24" align="middle" alt="">&nbsp;AWS&nbsp;RDS
-      &ensp; <img src="https://go-skill-icons.vercel.app/api/icons?i=s3&amp;theme=light" width="24" height="24" align="middle" alt="">&nbsp;AWS&nbsp;S3
-      &ensp; <img src="https://go-skill-icons.vercel.app/api/icons?i=docker&amp;theme=light" width="24" height="24" align="middle" alt="">&nbsp;Docker&nbsp;Compose
-      &ensp; <img src="https://go-skill-icons.vercel.app/api/icons?i=githubactions&amp;theme=light" width="24" height="24" align="middle" alt="">&nbsp;GitHub&nbsp;Actions
+      <img src="./assets/tech-stack/ec2.svg" width="24" height="24" align="middle" alt="">&nbsp;AWS&nbsp;EC2
+      &ensp; <img src="./assets/tech-stack/rds.svg" width="24" height="24" align="middle" alt="">&nbsp;AWS&nbsp;RDS
+      &ensp; <img src="./assets/tech-stack/s3.svg" width="24" height="24" align="middle" alt="">&nbsp;AWS&nbsp;S3
+      &ensp; <img src="./assets/tech-stack/docker.svg" width="24" height="24" align="middle" alt="">&nbsp;Docker&nbsp;Compose
+      &ensp; <img src="./assets/tech-stack/githubactions.svg" width="24" height="24" align="middle" alt="">&nbsp;GitHub&nbsp;Actions
     </td>
   </tr>
 </table>

@@ -54,13 +54,11 @@ Java와 Spring Boot로 백엔드를 개발합니다. AI 기능을 서비스에 �
       <a href="https://github.com/seen02/mAIpt"><img src="./assets/projects/maipt.png" width="100%" alt="마이피티 대표 화면"></a>
     </td>
     <td valign="middle">
-      <sub>01</sub>
       <h3>마이피티 (mAIpt)</h3>
-      <b>혼자 운동하는 사람 곁에 PT 선생님을 붙여 주는 앱</b>
+      <p><b>혼자 운동하는 사람 곁에 PT 선생님을 붙여 주는 앱</b></p>
       <p>카메라가 자세를 보고 음성으로 코칭하며,<br>운동이 끝나면 AI가 지난 기록과 비교한 리포트를 써 줍니다.</p>
-      <p>Google Play 출시 · AWS 배포와 모니터링 · Redis · 서버 전체 담당</p>
-      <sub>4인 팀 · 2026.02 – 2026.07 · 기획 · 팀 총괄 · 서버 · 관리자 웹 · AWS</sub><br>
-      <a href="https://play.google.com/store/apps/details?id=com.maipt">Google Play ↗</a> &nbsp;·&nbsp; <a href="https://github.com/seen02/mAIpt">GitHub ↗</a>
+      <ul><li>Google Play 출시</li><li>AWS 배포와 모니터링</li><li>Redis</li><li>서버 전체 담당</li></ul>
+      <p><a href="https://play.google.com/store/apps/details?id=com.maipt"><b>Google Play ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/seen02/mAIpt"><b>GitHub ↗</b></a></p>
     </td>
   </tr>
   <tr>
@@ -68,27 +66,23 @@ Java와 Spring Boot로 백엔드를 개발합니다. AI 기능을 서비스에 �
       <a href="https://github.com/seen02/geo-project"><img src="./assets/projects/frame.png" width="100%" alt="FRAME 대표 화면"></a><br><sub>위성영상 © Google</sub>
     </td>
     <td valign="middle">
-      <sub>02</sub>
       <h3>FRAME</h3>
-      <b>사진 한 장으로 촬영 위치와 조건을 찾아 주는 AI 도구</b>
+      <p><b>사진 한 장으로 촬영 위치와 조건을 찾아 주는 AI 도구</b></p>
       <p>사진을 올리면 AI가 사진 속 단서로 촬영 위치를 찾고,<br>어디에 서서 몇 mm 렌즈로 언제 찍으면 되는지<br>위성 지도 위에 보여 줍니다.</p>
-      <p>AI 촬영지 조사 · 촬영 위치와 각도, 렌즈 정보와 촬영 시간 제공</p>
-      <sub>개인 · 엘티메트릭 인턴십 · 2026.10 – 2026.11</sub><br>
-      <a href="https://github.com/seen02/geo-project">GitHub ↗</a>
+      <ul><li>AI 촬영지 조사</li><li>촬영 위치와 각도, 렌즈 정보와 촬영 시간 제공</li></ul>
+      <p><a href="https://github.com/seen02/geo-project"><b>GitHub ↗</b></a></p>
     </td>
   </tr>
   <tr>
     <td width="44%" align="center" valign="middle">
-      <a href="https://github.com/seen02/Workhub"><img src="./assets/projects/workhub.png" width="100%" alt="Workhub 대표 화면"></a><br><sub>예시 데이터</sub>
+      <a href="https://github.com/seen02/Workhub"><img src="./assets/projects/workhub.png" width="100%" alt="Workhub 대표 화면"></a>
     </td>
     <td valign="middle">
-      <sub>03</sub>
       <h3>Workhub</h3>
-      <b>사내 문서 도구 도입을 제안하고, 그 안에 업무 관리를 넣은 사내 도구</b>
+      <p><b>사내 문서 도구 도입을 제안하고, 그 안에 업무 관리를 넣은 사내 도구</b></p>
       <p>흩어지던 업무를 문서 도구 안으로 모으고,<br>메신저에 한 줄로 보고하면 문서까지 반영되게 했습니다.</p>
-      <p>직원 200명 대상 사내 운영 ·<br>문서 도구(Outline) 도입 제안과 코드 수정 · 온프레미스 AI</p>
-      <sub>개인 · 엘티메트릭 인턴십 · 2026.09 – 2026.10</sub><br>
-      <a href="https://github.com/seen02/Workhub">GitHub ↗</a>
+      <ul><li>직원 200명 대상 사내 운영</li><li>문서 도구(Outline) 도입 제안과 코드 수정</li><li>온프레미스 AI</li></ul>
+      <p><a href="https://github.com/seen02/Workhub"><b>GitHub ↗</b></a></p>
     </td>
   </tr>
 </table>

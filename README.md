@@ -48,11 +48,34 @@ Java와 Spring Boot로 백엔드를 개발합니다. AI 기능을 서비스에 �
 
 ## 대표 프로젝트
 
+### 마이피티 (mAIpt)
+**혼자 운동하는 사람 곁에 PT 선생님을 붙여 주는 앱**
 
-- **[mAIpt](https://github.com/seen02/mAIpt)** · 운동 기록 앱의 Spring Boot API, AI 리포트 연동, AWS 배포를 맡았습니다. [Google Play](https://play.google.com/store/apps/details?id=com.maipt)
+카메라가 자세를 보고 음성으로 코칭하며, 운동이 끝나면 AI가 지난 기록과 비교한 리포트를 써 줍니다.
 
-- **[Workhub](https://github.com/seen02/Workhub)** · Rocket.Chat 보고를 Outline 업무 문서에 반영하고, 확정 시 권한을 다시 확인해 중복 반영을 방지하도록 구현했습니다.
+- Google Play 출시 · AWS 배포와 모니터링 · Redis · 서버 전체 담당
+- 4인 팀 · 2026.02 – 2026.07 · 기획 · 팀 총괄 · 서버 · 관리자 웹 · AWS
 
-- **[FRAME](https://github.com/seen02/geo-project)** · 사진 촬영지 조사 도구의 Node.js 서버를 구현했습니다. 실시간 진행 기록, 중단 후 이어받기, 근거 리포트를 연결했습니다.
+[Google Play](https://play.google.com/store/apps/details?id=com.maipt) · [GitHub](https://github.com/seen02/mAIpt)
+
+### FRAME
+**사진 한 장으로 촬영 위치와 조건을 찾아 주는 AI 도구**
+
+사진을 올리면 AI가 사진 속 단서로 촬영 위치를 찾고, 어디에 서서 몇 mm 렌즈로 언제 찍으면 되는지 위성 지도 위에 보여 줍니다.
+
+- AI 촬영지 조사 · 촬영 위치와 각도, 렌즈 정보와 촬영 시간 제공
+- 개인 · 엘티메트릭 인턴십 · 2026.10 – 2026.11
+
+[GitHub](https://github.com/seen02/geo-project)
+
+### Workhub
+**사내 문서 도구 도입을 제안하고, 그 안에 업무 관리를 넣은 사내 도구**
+
+흩어지던 업무를 문서 도구 안으로 모으고, 메신저에 한 줄로 보고하면 문서까지 반영되게 했습니다.
+
+- 직원 200명 대상 사내 운영 · 문서 도구(Outline) 도입 제안과 코드 수정 · 온프레미스 AI
+- 개인 · 엘티메트릭 인턴십 · 2026.09 – 2026.10
+
+[GitHub](https://github.com/seen02/Workhub)
 
 [이메일](mailto:utreal2394@gmail.com)

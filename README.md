@@ -85,6 +85,18 @@ Java와 Spring Boot로 백엔드를 개발합니다. AI 기능을 서비스에 �
       <p><a href="https://github.com/seen02/Workhub"><b>GitHub ↗</b></a></p>
     </td>
   </tr>
+  <tr>
+    <td width="44%" align="center" valign="middle">
+      <a href="https://github.com/kyjglobal/reproloop"><img src="./assets/projects/reproloop.png" width="100%" alt="ReproLoop 대표 화면"></a>
+    </td>
+    <td valign="middle">
+      <h3>ReproLoop</h3>
+      <p><b>버그를 알려 준 테스터에게 고쳐졌다는 소식이 돌아가게 하는 도구</b></p>
+      <p>Discord 버그 제보를 정해진 양식으로 모으고 중복을 묶어,<br>패치가 나오면 제보한 사람 모두에게 한 번씩 알려 줍니다.</p>
+      <ul><li>외부 포트 0개로 설치되는 내부망 구조</li><li>중복 제보를 묶어도 알림은 한 사람에게 한 번</li></ul>
+      <p><a href="https://github.com/kyjglobal/reproloop"><b>GitHub ↗</b></a></p>
+    </td>
+  </tr>
 </table>
 
 [이메일](mailto:utreal2394@gmail.com)

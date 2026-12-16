@@ -1,47 +1,78 @@
 # 강신정 · Seen
 
-Java와 Spring Boot로 백엔드를 개발합니다. AI 기능을 서비스에 연결하고 AWS 배포를 자동화해 왔으며, 기능을 만든 뒤에도 팀이 쉽게 운영하고 개선할 수 있는 구조를 고민합니다.
+사용하는 사람을 먼저 생각하며 기능을 만드는 백엔드 · AI 서비스 개발자입니다.
+
+- 새 기능은 새 화면을 늘리기보다, 사람들이 이미 쓰는 화면 안에 넣으려고 합니다.
+- 출시 전에는 직접 써 보고, 출시 후에는 배포와 모니터링, 사용 안내까지 챙깁니다.
+- AI 기능은 AI가 틀리는 경우부터 생각하고 만듭니다.
 
 ## 기술 스택
 
 <table>
   <tr>
-    <th scope="row" align="left" valign="middle">백엔드</th>
+    <th scope="row" width="150" align="left" valign="middle">FE</th>
     <td>
-      <img src="./assets/tech-stack/java.svg" width="24" height="24" align="middle" alt="">&nbsp;Java
+      <img src="./assets/tech-stack/react.svg" width="24" height="24" align="middle" alt="">&nbsp;React
+      &ensp; <img src="./assets/tech-stack/typescript.svg" width="24" height="24" align="middle" alt="">&nbsp;TypeScript
+      &ensp; <img src="./assets/tech-stack/javascript.svg" width="24" height="24" align="middle" alt="">&nbsp;JavaScript
+      &ensp; <img src="./assets/tech-stack/nextjs.svg" width="24" height="24" align="middle" alt="">&nbsp;Next.js
+      &ensp; <img src="./assets/tech-stack/vite.svg" width="24" height="24" align="middle" alt="">&nbsp;Vite
+    </td>
+  </tr>
+  <tr>
+    <th scope="row" width="150" align="left" valign="middle">BE</th>
+    <td>
+      <img src="./assets/tech-stack/java.svg" width="24" height="24" align="middle" alt="">&nbsp;Java&nbsp;21
       &ensp; <img src="./assets/tech-stack/spring.svg" width="24" height="24" align="middle" alt="">&nbsp;Spring&nbsp;Boot
+      &ensp; <img src="./assets/tech-stack/springsecurity.svg" width="24" height="24" align="middle" alt="">&nbsp;Spring&nbsp;Security
       &ensp; <img src="./assets/tech-stack/jpa.svg" width="24" height="24" align="middle" alt="">&nbsp;JPA
-      &ensp; <img src="./assets/tech-stack/querydsl.svg" width="24" height="24" align="middle" alt="">&nbsp;Querydsl
+      &ensp; <img src="./assets/tech-stack/querydsl.svg" width="24" height="24" align="middle" alt="">&nbsp;QueryDSL
       &ensp; <img src="./assets/tech-stack/python.svg" width="24" height="24" align="middle" alt="">&nbsp;Python
       &ensp; <img src="./assets/tech-stack/fastapi.svg" width="24" height="24" align="middle" alt="">&nbsp;FastAPI
       &ensp; <img src="./assets/tech-stack/nodejs.svg" width="24" height="24" align="middle" alt="">&nbsp;Node.js
     </td>
   </tr>
   <tr>
-    <th scope="row" align="left" valign="middle">데이터</th>
+    <th scope="row" width="150" align="left" valign="middle">DB</th>
     <td>
       <img src="./assets/tech-stack/mysql.svg" width="24" height="24" align="middle" alt="">&nbsp;MySQL
-      &ensp; <img src="./assets/tech-stack/redis.svg" width="24" height="24" align="middle" alt="">&nbsp;Redis
       &ensp; <img src="./assets/tech-stack/postgresql.svg" width="24" height="24" align="middle" alt="">&nbsp;PostgreSQL
+      &ensp; <img src="./assets/tech-stack/redis.svg" width="24" height="24" align="middle" alt="">&nbsp;Redis
+      &ensp; <img src="./assets/tech-stack/sqlite.svg" width="24" height="24" align="middle" alt="">&nbsp;SQLite
       &ensp; <img src="./assets/tech-stack/pgvector.svg" width="24" height="24" align="middle" alt="">&nbsp;pgvector
     </td>
   </tr>
   <tr>
-    <th scope="row" align="left" valign="middle">AI&nbsp;연동</th>
-    <td>
-      <img src="./assets/tech-stack/gemini.svg" width="24" height="24" align="middle" alt="">&nbsp;Gemini&nbsp;API
-      &ensp; <img src="./assets/tech-stack/ollama.svg" width="24" height="24" align="middle" alt="">&nbsp;Ollama
-      &ensp; <img src="./assets/tech-stack/codex.svg" width="24" height="24" align="middle" alt="">&nbsp;Codex&nbsp;CLI
-    </td>
-  </tr>
-  <tr>
-    <th scope="row" align="left" valign="middle">인프라·배포</th>
+    <th scope="row" width="150" align="left" valign="middle">인프라&nbsp;·&nbsp;CI/CD</th>
     <td>
       <img src="./assets/tech-stack/ec2.svg" width="24" height="24" align="middle" alt="">&nbsp;AWS&nbsp;EC2
       &ensp; <img src="./assets/tech-stack/rds.svg" width="24" height="24" align="middle" alt="">&nbsp;AWS&nbsp;RDS
       &ensp; <img src="./assets/tech-stack/s3.svg" width="24" height="24" align="middle" alt="">&nbsp;AWS&nbsp;S3
       &ensp; <img src="./assets/tech-stack/docker.svg" width="24" height="24" align="middle" alt="">&nbsp;Docker&nbsp;Compose
+      &ensp; <img src="./assets/tech-stack/ubuntu.svg" width="24" height="24" align="middle" alt="">&nbsp;Linux&nbsp;(Ubuntu)
+      &ensp; <img src="./assets/tech-stack/nginx.svg" width="24" height="24" align="middle" alt="">&nbsp;Nginx
       &ensp; <img src="./assets/tech-stack/githubactions.svg" width="24" height="24" align="middle" alt="">&nbsp;GitHub&nbsp;Actions
+    </td>
+  </tr>
+  <tr>
+    <th scope="row" width="150" align="left" valign="middle">AI</th>
+    <td>
+      <img src="./assets/tech-stack/gemini.svg" width="24" height="24" align="middle" alt="">&nbsp;Gemini&nbsp;API
+      &ensp; <img src="./assets/tech-stack/codex.svg" width="24" height="24" align="middle" alt="">&nbsp;Codex&nbsp;CLI
+      &ensp; <img src="./assets/tech-stack/ollama.svg" width="24" height="24" align="middle" alt="">&nbsp;Ollama
+      &ensp; <img src="./assets/tech-stack/qwen.svg" width="24" height="24" align="middle" alt="">&nbsp;Qwen3&nbsp;(로컬&nbsp;LLM)
+    </td>
+  </tr>
+  <tr>
+    <th scope="row" width="150" align="left" valign="middle">테스트&nbsp;·&nbsp;모니터링</th>
+    <td>
+      <img src="./assets/tech-stack/junit.svg" width="24" height="24" align="middle" alt="">&nbsp;JUnit&nbsp;5
+      &ensp; <img src="./assets/tech-stack/mockmvc.svg" width="24" height="24" align="middle" alt="">&nbsp;MockMvc
+      &ensp; <img src="./assets/tech-stack/pytest.svg" width="24" height="24" align="middle" alt="">&nbsp;pytest
+      &ensp; <img src="./assets/tech-stack/vitest.svg" width="24" height="24" align="middle" alt="">&nbsp;Vitest
+      &ensp; <img src="./assets/tech-stack/prometheus.svg" width="24" height="24" align="middle" alt="">&nbsp;Prometheus
+      &ensp; <img src="./assets/tech-stack/grafana.svg" width="24" height="24" align="middle" alt="">&nbsp;Grafana
+      &ensp; <img src="./assets/tech-stack/sentry.svg" width="24" height="24" align="middle" alt="">&nbsp;Sentry
     </td>
   </tr>
 </table>

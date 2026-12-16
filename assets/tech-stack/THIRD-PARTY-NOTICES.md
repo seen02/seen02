@@ -19,6 +19,21 @@ The following icons come from [Go Skill Icons](https://github.com/LelouchFR/skil
 - `s3.svg`
 - `docker.svg`
 - `githubactions.svg`
+- `react.svg`
+- `typescript.svg`
+- `javascript.svg`
+- `nextjs.svg`
+- `vite.svg`
+- `springsecurity.svg`
+- `sqlite.svg`
+- `ubuntu.svg`
+- `nginx.svg`
+- `junit.svg`
+- `pytest.svg`
+- `vitest.svg`
+- `prometheus.svg`
+- `grafana.svg`
+- `sentry.svg`
 
 ## MIT License
 
